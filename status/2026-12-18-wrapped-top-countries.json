@@ -1,30 +1,40 @@
 {
   "bluesky": {
-    "state": "publishing",
-    "at": "2026-12-20T00:00:39.243Z"
+    "state": "success",
+    "at": "2026-12-20T00:00:43.109Z",
+    "url": "https://bsky.app/profile/mytypeof.dev/post/3n52preelex2d"
   },
   "mastodon": {
-    "state": "publishing",
-    "at": "2026-12-20T00:00:39.243Z"
+    "state": "success",
+    "at": "2026-12-20T00:00:44.980Z",
+    "url": "https://mastodon.online/@mytypeofradio/117815695430679799"
   },
   "facebook": {
-    "state": "publishing",
-    "at": "2026-12-20T00:00:39.243Z"
+    "state": "success",
+    "at": "2026-12-20T00:00:49.565Z",
+    "url": "https://www.facebook.com/114707937245301_1820297373432998"
   },
   "threads": {
-    "state": "publishing",
-    "at": "2026-12-20T00:00:39.243Z"
+    "state": "success",
+    "at": "2026-12-20T00:01:04.801Z",
+    "url": "https://www.threads.com/@mytypeofradio/post/DhJkRnsmLt4"
   },
   "linkedin": {
-    "state": "publishing",
-    "at": "2026-12-20T00:00:39.243Z"
+    "state": "success",
+    "at": "2026-12-20T00:01:31.196Z",
+    "url": "https://www.linkedin.com/feed/update/urn:li:share:7540204681956917248"
   },
   "x": {
-    "state": "publishing",
-    "at": "2026-12-20T00:00:39.243Z"
+    "state": "success",
+    "at": "2026-12-20T00:01:33.826Z",
+    "url": "https://twitter.com/mytypeofradio/status/2134439017789653285"
   },
   "instagram": {
-    "state": "publishing",
-    "at": "2026-12-20T00:00:39.243Z"
+    "state": "processing",
+    "at": "2026-12-20T00:03:49.010Z",
+    "since": "2026-12-20T00:03:49.010Z",
+    "processing": {
+      "postId": "6b271addba690c34a10a15bd"
+    }
   }
 }
