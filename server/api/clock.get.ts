@@ -8,10 +8,13 @@ export default defineEventHandler(async (event): Promise<{ state: ClockState | n
   await requireUserSession(event)
   const { wakeSecret } = useRuntimeConfig()
   if (!wakeSecret) throw createError({ status: 503, message: 'The wake secret is not set' })
+  // Typed by hand: the JSON import's type only has the keys this copy's config holds.
+  const { wakeUrl } = config as { wakeUrl?: string }
+  if (!wakeUrl) throw createError({ status: 503, message: 'wakeUrl is not set in the config' })
 
   let response: Response
   try {
-    response = await fetch(config.wakeUrl, {
+    response = await fetch(wakeUrl, {
       headers: { authorization: `Bearer ${wakeSecret}` },
       signal: AbortSignal.timeout(10_000),
     })
