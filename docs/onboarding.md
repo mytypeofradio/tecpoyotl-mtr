@@ -67,8 +67,8 @@ mise switch to it automatically, and CI reads the same file. pnpm's
 version is pinned in `package.json`.
 
 ```bash
-git clone https://github.com/ackzell/tecpoyotl.git
-cd tecpoyotl
+git clone https://github.com/mytypeofradio/tecpoyotl-mtr.git
+cd tecpoyotl-mtr
 pnpm install
 pnpm check            # format, lint, type check: the gate for every change
 pnpm test             # unit tests; they never call real APIs

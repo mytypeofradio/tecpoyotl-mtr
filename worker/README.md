@@ -54,7 +54,7 @@ the free plan.
    ```
 
 4. **The dispatch token.** On GitHub, create a fine-grained personal access
-   token: resource owner `ackzell`, only the `tecpoyotl` repository,
+   token: resource owner `mytypeofradio`, only the `tecpoyotl-mtr` repository,
    repository permission **Actions: Read and write**, nothing else. Then
    `pnpm exec wrangler secret put DISPATCH_TOKEN -c worker/wrangler.jsonc`
    and paste it. Note when it expires: when it does, dispatches fail (see

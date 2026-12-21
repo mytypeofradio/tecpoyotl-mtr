@@ -14,7 +14,7 @@
   // SQLite-backed, which the free plan requires.
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Clock"] }],
   "vars": {
-    "GITHUB_REPO": "ackzell/tecpoyotl",
+    "GITHUB_REPO": "mytypeofradio/tecpoyotl-mtr",
     "WORKFLOW": "publish.yml",
     "REF": "main",
   },

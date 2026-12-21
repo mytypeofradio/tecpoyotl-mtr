@@ -72,7 +72,7 @@ Done on Dec 6, 2026. Only needed again to rebuild it from scratch.
      (Metadata: Read-only comes with it)
    - Where can it be installed: **Any account**. A private app may only let
      its owner log in. Outsiders can authorize it, but `canPush` rejects them.
-2. **Install it** on `ackzell`, only the `tecpoyotl` repository. (No repo
+2. **Install it** on the `mytypeofradio` org, only the `tecpoyotl-mtr` repository. (No repo
    choice means the Contents permission is missing.)
 3. **Generate a client secret** in the app's settings, **Credentials** >
    **Client secrets**.

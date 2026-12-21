@@ -417,7 +417,7 @@ helps on github.com, where the Validate check stays the safety net.
 
 ## Progress
 
-Repo: `ackzell/tecpoyotl` (public); `main` is the default branch.
+Repo: `mytypeofradio/tecpoyotl-mtr` (public; moved from `ackzell/tecpoyotl` on Dec 21); `main` is the default branch.
 
 Step 1:
 
@@ -549,6 +549,20 @@ Waiting on the user:
       field)
 - [ ] Rotate or revoke the old `.env` secrets (LinkedIn app secret, Postgres
       password, `ENCRYPTION_KEY`)
+- [ ] Move the repo to `mytypeofradio/tecpoyotl-mtr` (Dec 21), so a second
+      copy can schedule personal posts. Code and docs already point there.
+      In order:
+  - [ ] Transfer the repo and rename it to `tecpoyotl-mtr`; `git remote
+        set-url origin https://github.com/mytypeofradio/tecpoyotl-mtr.git`
+  - [ ] Check that the GitHub Secrets came along and that the org's
+        Actions settings allow workflows and let `GITHUB_TOKEN` write
+  - [ ] Add the co-host to the repo with write access
+  - [ ] New `DISPATCH_TOKEN` (resource owner `mytypeofradio`), into the
+        clock with `wrangler secret put`; update `dispatchTokenExpires`
+  - [ ] `pnpm worker:deploy` (new `GITHUB_REPO`), then check a dispatch
+  - [ ] Install the GitHub App on the org (only `tecpoyotl-mtr`), then
+        `pnpm ui:deploy` and log in
+  - [ ] Only after all of the above: create the personal copy
 
 ## Risks and open questions
 
