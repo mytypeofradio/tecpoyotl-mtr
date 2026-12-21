@@ -514,7 +514,7 @@ Clock Worker (Risks #3):
       (pinned by `account_id`) at `tecpoyotl.mytypeofradio.workers.dev`;
       `WAKE_SECRET` in the Worker, GitHub Secrets and `.env`;
       `DISPATCH_TOKEN` (fine-grained, Actions: Read and write) expires
-      2027-12-06; `wakeUrl` in the config
+      2027-12-06 (replaced Dec 21 by an org-owned token, expires 2027-12-22); `wakeUrl` in the config
 - [x] Checked with a real scheduled post (Dec 6): due 15:34:00 UTC,
       dispatched at 15:34:00.04, run created at 15:34:01, first channel out
       at 15:34:32 and all seven by 15:35:36
@@ -552,14 +552,15 @@ Waiting on the user:
 - [ ] Move the repo to `mytypeofradio/tecpoyotl-mtr` (Dec 21), so a second
       copy can schedule personal posts. Code and docs already point there.
       In order:
-  - [ ] Transfer the repo and rename it to `tecpoyotl-mtr`; `git remote
+  - [x] Transfer the repo and rename it to `tecpoyotl-mtr`; `git remote
         set-url origin https://github.com/mytypeofradio/tecpoyotl-mtr.git`
   - [ ] Check that the GitHub Secrets came along and that the org's
         Actions settings allow workflows and let `GITHUB_TOKEN` write
   - [ ] Add the co-host to the repo with write access
-  - [ ] New `DISPATCH_TOKEN` (resource owner `mytypeofradio`), into the
-        clock with `wrangler secret put`; update `dispatchTokenExpires`
-  - [ ] `pnpm worker:deploy` (new `GITHUB_REPO`), then check a dispatch
+  - [x] New `DISPATCH_TOKEN` (resource owner `mytypeofradio`, expires
+        2027-12-22), into the clock with `wrangler secret put`
+  - [x] `pnpm worker:deploy` (new `GITHUB_REPO`); still to check a real
+        dispatch on the next due post
   - [ ] Install the GitHub App on the org (only `tecpoyotl-mtr`), then
         `pnpm ui:deploy` and log in
   - [ ] Only after all of the above: create the personal copy
