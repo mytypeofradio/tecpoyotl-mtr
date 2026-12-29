@@ -84,6 +84,35 @@ offset, text too long for a channel, missing alt text, a missing image) shows
 up as a red check with the file and the reason. Run `pnpm validate` locally
 for the same check.
 
+### Checking posts in VS Code
+
+In VS Code the same check runs while you write. The **validate posts** task
+(`.vscode/tasks.json`, `pnpm validate:watch`) checks again on every save and
+puts each problem, such as "x: text is 291 characters, the limit is 280", in
+the Problems panel (⇧⌘P → **View: Focus Problems**) and as a squiggle on the
+line it's about: the `text.<channel>` override if the post has one, else the
+body.
+
+The task only feeds the Problems panel when VS Code runs it: running
+`pnpm validate:watch` in a terminal yourself prints the same lines, but no
+squiggles. Either way works:
+
+- **Start it with the folder (once per machine):** Command Palette →
+  **Tasks: Manage Automatic Tasks** → **Allow Automatic Tasks**, then
+  **Developer: Reload Window**. From then on it starts whenever you open the
+  folder. VS Code keeps automatic tasks off by default, because a repo could
+  otherwise run commands just by being opened.
+- **Start it by hand:** Command Palette → **Tasks: Run Task** →
+  **validate posts**.
+
+Its terminal stays hidden; to check that it's running, look for "validate
+posts" in the Terminal panel's list. (**Tasks: Terminate Task** lists it
+too, but choosing it there stops it.) After editing `.vscode/tasks.json`,
+restart it with **Tasks: Restart Running Task**.
+
+The UI's composer will show each channel's character count as you type
+(step 4 in `docs/plan.md`); until then, this task is the quickest check.
+
 | To...                               | Do this                                             |
 | ----------------------------------- | --------------------------------------------------- |
 | Reschedule or edit a scheduled post | Edit the file before it publishes                   |
@@ -143,6 +172,7 @@ pnpm install
 pnpm check            # format, lint, type check
 pnpm test             # unit tests (never call real APIs)
 pnpm validate         # check posts, status files and config
+pnpm validate:watch   # the same, again on every save (the VS Code task runs it)
 pnpm publisher:dry    # what is due right now; calls no API, writes nothing
 pnpm dev              # the web UI at http://localhost:3000 (login setup: docs/ui.md)
 ```

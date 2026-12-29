@@ -1,10 +1,13 @@
 import { daysUntil, type Config } from './config'
+import { errorLine } from './locate'
 import { loadConfig, loadPosts, readStatuses } from './repo'
 
 export interface Problem {
   level: 'error' | 'warning'
   /** Repo-relative path the problem is in, if any. */
   file?: string
+  /** 1-based line in `file`, where known. */
+  line?: number
   message: string
 }
 
@@ -31,7 +34,12 @@ export function checkRepo(root: string, now: Date): Problem[] {
 
   for (const post of loadPosts(root).invalid) {
     for (const message of post.errors) {
-      problems.push({ level: 'error', file: `posts/${post.id}.md`, message })
+      problems.push({
+        level: 'error',
+        file: `posts/${post.id}.md`,
+        line: errorLine(post.source, message),
+        message,
+      })
     }
   }
 
@@ -68,9 +76,20 @@ export function checkRepo(root: string, now: Date): Problem[] {
 /** GitHub Actions workflow commands, so problems show up as annotations. */
 export function formatAnnotations(problems: Problem[]): string[] {
   return problems.map((p) => {
-    const props = p.file ? ` file=${escapeProperty(p.file)}` : ''
+    let props = p.file ? ` file=${escapeProperty(p.file)}` : ''
+    if (p.file && p.line) props += `,line=${p.line}`
     return `::${p.level}${props}::${escapeData(p.message)}`
   })
+}
+
+/**
+ * One `file:line:col: level: message` line per problem, the format the
+ * VS Code task's problem matcher reads (`.vscode/tasks.json`).
+ */
+export function formatEditorLines(problems: Problem[]): string[] {
+  return problems.map(
+    (p) => `${p.file ?? 'tecpoyotl.config.json'}:${p.line ?? 1}:1: ${p.level}: ${p.message}`,
+  )
 }
 
 /** Markdown for the GitHub Actions run summary. */

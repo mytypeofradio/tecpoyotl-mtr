@@ -45,6 +45,7 @@ override in `pnpm-workspace.yaml` and keeps its own CLI (`nuxt dev`/`build`).
 | `pnpm typecheck`          | `vue-tsc -b --noEmit` only                                                                                   |
 | `pnpm dev` / `pnpm build` | Nuxt dev server / production build                                                                           |
 | `pnpm validate`           | Checks posts, status files, config and the Threads token expiry. Exits 1 on errors. Run by `validate.yml`    |
+| `pnpm validate:watch`     | The same checks on every change, as `file:line:col` lines; the VS Code task in `.vscode/tasks.json` runs it  |
 | `pnpm publisher:dry`      | Publisher dry run: prints what is due, calls no API, writes nothing. Reads `.env` if present                 |
 | `pnpm publisher`          | Real publisher run: publishes due posts and commits + pushes `status/`. Normally only CI runs this           |
 | `pnpm publisher:wake`     | Sends the next due moment to the clock Worker (`--state` shows its state). Run by both workflows             |
@@ -71,7 +72,9 @@ if Nuxt code changed). Run `pnpm fmt` before committing.
   (`tecpoyotl.config.json`, strict: non-secret IDs only), `repo.ts` (file I/O),
   `git.ts` (commit, `pull --rebase`, push with retries),
   `summary.ts` (run summary markdown). `validate.ts` — the `pnpm validate`
-  CLI; its checks and output (annotations, summary) are in `check-repo.ts`.
+  CLI (`--watch` for the VS Code task); its checks and output (annotations,
+  summary, editor lines) are in `check-repo.ts`; `locate.ts` maps a post
+  error to the line it's about.
 - `publisher/adapters/` — one adapter per channel implementing
   `PlatformAdapter` (`types.ts`), registered in `registry.ts`. Adapters get
   the final text, an optional card link and media URLs; they read credentials

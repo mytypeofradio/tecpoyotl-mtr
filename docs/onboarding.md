@@ -73,6 +73,8 @@ pnpm install
 pnpm check            # format, lint, type check: the gate for every change
 pnpm test             # unit tests; they never call real APIs
 pnpm validate         # checks posts/, status/ and the config
+                      # (VS Code: the "validate posts" task reruns it on save;
+                      #  to start it with the folder, see README, "Checking posts in VS Code")
 pnpm publisher:dry    # what is due right now; no API calls, writes nothing
 ```
 

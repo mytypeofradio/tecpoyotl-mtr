@@ -16,6 +16,7 @@
     "publisher": "tsx publisher/index.ts",
     "publisher:dry": "tsx publisher/index.ts --dry-run",
     "validate": "tsx publisher/validate.ts",
+    "validate:watch": "tsx publisher/validate.ts --watch",
     "publisher:wake": "tsx publisher/wake.ts",
     "worker:dev": "wrangler dev -c worker/wrangler.jsonc",
     "worker:deploy": "wrangler deploy -c worker/wrangler.jsonc",
