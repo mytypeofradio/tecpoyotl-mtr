@@ -1,0 +1,36 @@
+{
+  // Checks posts as you write them: `pnpm validate:watch` runs the same
+  // checks as CI (`pnpm validate`), including each channel's character
+  // count, and its findings show in the Problems panel and as squiggles.
+  // It starts when the folder opens (VS Code asks once to allow automatic
+  // tasks); otherwise run "Tasks: Run Task" → "validate posts".
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "validate posts",
+      "type": "shell",
+      "command": "pnpm validate:watch",
+      "isBackground": true,
+      "runOptions": { "runOn": "folderOpen" },
+      "presentation": { "reveal": "never", "panel": "dedicated", "clear": true },
+      "problemMatcher": {
+        "owner": "tecpoyotl",
+        "source": "tecpoyotl",
+        "fileLocation": ["relative", "${workspaceFolder}"],
+        "pattern": {
+          "regexp": "^(.+?):(\\d+):(\\d+): (error|warning): (.*)$",
+          "file": 1,
+          "line": 2,
+          "column": 3,
+          "severity": 4,
+          "message": 5
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "^validate: checking",
+          "endsPattern": "^validate: done"
+        }
+      }
+    }
+  ]
+}

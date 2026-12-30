@@ -9,6 +9,8 @@ import { parseConfig, type Config } from './config'
 export interface InvalidPost {
   id: string
   errors: string[]
+  /** The file's text, to locate errors in it. */
+  source: string
 }
 
 /** Read and validate every `posts/*.md`. */
@@ -22,11 +24,12 @@ export function loadPosts(root: string): { posts: Post[]; invalid: InvalidPost[]
     .filter((f) => f.endsWith('.md'))
     .sort()) {
     const id = file.slice(0, -3)
-    const result = checkPost(id, readFileSync(join(dir, file), 'utf8'), {
+    const source = readFileSync(join(dir, file), 'utf8')
+    const result = checkPost(id, source, {
       fileExists: (p) => existsSync(join(root, p)),
     })
     if (result.ok) posts.push(result.post)
-    else invalid.push({ id, errors: result.errors })
+    else invalid.push({ id, errors: result.errors, source })
   }
   return { posts, invalid }
 }
