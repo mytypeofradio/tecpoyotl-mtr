@@ -1,5 +1,5 @@
 ---
-draft: true
+publishAt: 2026-12-31T09:00:00-06:00
 channels: [bluesky, mastodon, facebook, threads, linkedin, x, instagram]
 media:
   - src: https://pub-97690ad735884f8b99d7b8861adf9797.r2.dev/buzzsprout-playback-2026/Playback%202026%20Back%20catalog.mp4
