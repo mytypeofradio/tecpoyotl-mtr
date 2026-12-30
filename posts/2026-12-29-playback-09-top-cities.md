@@ -6,4 +6,4 @@ media:
     alt: 'Animación de Buzzsprout Playback 2026 sobre fondo turquesa: 462 ciudades escucharon este año, en un mapa. Ciudades con más descargas: Reus (333), Des Moines (147), Ashburn (139), North Bergen (130), North Charleston (77) y Council Bluffs (68).'
 ---
 
-Que los de Reus levanten la manoooooo ✋✋. ¿Qué tal una foto de un lugar icónico de tu ciudad para este stat?
+Que los de Reus 🇪🇸 levanten la manoooooo ✋✋. ¿Qué tal una foto de un lugar icónico de tu ciudad para este stat?

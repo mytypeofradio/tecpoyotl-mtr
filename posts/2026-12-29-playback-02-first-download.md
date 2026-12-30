@@ -6,6 +6,6 @@ media:
     alt: 'Animación de Buzzsprout Playback 2026 sobre fondo naranja: la primera descarga de 2026 fue a las 9:56 AM del Año Nuevo, desde North Bergen, Nueva Jersey, marcada en un mapa.'
 ---
 
-Bueno, parece que en USA es donde nos escucharon por primera vez en el año.
+Bueno, parece que en USA 🇺🇸 es donde nos escucharon por primera vez en el año.
 
 ¿Dónde crees que será la primera descarga de 2027? Deja tu pronóstico aquí 👇

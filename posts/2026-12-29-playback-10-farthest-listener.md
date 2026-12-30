@@ -6,4 +6,4 @@ media:
     alt: 'Animación de Buzzsprout Playback 2026 sobre fondo durazno: un mapa traza una línea hasta Auckland, Nueva Zelanda, la persona que escuchó desde más lejos, a 11,985 millas.'
 ---
 
-¡Wow, eso sí que está lejos para nosotros!
+¡Wow, Nueva Zelanda 🇳🇿! Eso sí que está lejos para nosotros.

@@ -6,4 +6,4 @@ media:
     alt: 'Animación de Buzzsprout Playback 2026 sobre fondo coral: un globo terráqueo y el podcast escuchado en 88 países. Países con más descargas: Estados Unidos (938), España (596), México (165), Vietnam (91) y Reino Unido (73).'
 ---
 
-En este conteo más general (de todas nuestras plataformas a la vez) ya Estados Unidos fue por bastante el país que más descargó nuestras instancias. Deja tu emoji favorito si nos escuchas desde allá 😉. O un gif que represente a tu país si nos escuchaste desde otra parte 😝.
+En este conteo más general (de todas nuestras plataformas a la vez) ya Estados Unidos 🇺🇸 fue por bastante el país que más descargó nuestras instancias. Deja tu emoji favorito si nos escuchas desde allá 😉. O un gif que represente a tu país si nos escuchaste desde otra parte 😝.
