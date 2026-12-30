@@ -30,11 +30,11 @@
     "url": "https://twitter.com/mytypeofradio/status/2138410515965632834"
   },
   "instagram": {
-    "state": "processing",
-    "at": "2026-12-30T23:05:08.841Z",
-    "since": "2026-12-30T23:05:08.841Z",
+    "state": "publishing",
+    "at": "2026-12-30T23:11:02.081Z",
     "processing": {
       "postId": "6b358d9e897ea29066c2f4e1"
-    }
+    },
+    "since": "2026-12-30T23:05:08.841Z"
   }
 }
