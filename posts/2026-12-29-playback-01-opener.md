@@ -10,7 +10,7 @@ text:
 
     Prepárate para algunos stats muy divertidos acerca de nuestro 2026 juntos jeje
 
-    En los próximos días te vamos a ir contando lo que el Playback de @buzzsprout nos dejó
+    Antes de que termine el año te vamos a ir contando lo que el Playback de @buzzsprout nos dejó
 
     ¡Gracias por no dejar morir el proyecto! 🥺🥺
   threads: |-
@@ -18,7 +18,7 @@ text:
 
     Prepárate para algunos stats muy divertidos acerca de nuestro 2026 juntos jeje
 
-    En los próximos días te vamos a ir contando lo que el Playback de @buzzsprout nos dejó
+    Antes de que termine el año te vamos a ir contando lo que el Playback de @buzzsprout nos dejó
 
     ¡Gracias por no dejar morir el proyecto! 🥺🥺
   instagram: |-
@@ -26,7 +26,7 @@ text:
 
     Prepárate para algunos stats muy divertidos acerca de nuestro 2026 juntos jeje
 
-    En los próximos días te vamos a ir contando lo que el Playback de @buzzsprout nos dejó
+    Antes de que termine el año te vamos a ir contando lo que el Playback de @buzzsprout nos dejó
 
     ¡Gracias por no dejar morir el proyecto! 🥺🥺
 ---
@@ -35,6 +35,6 @@ text:
 
 Prepárate para algunos stats muy divertidos acerca de nuestro 2026 juntos jeje
 
-En los próximos días te vamos a ir contando lo que el Playback de Buzzsprout nos dejó
+Antes de que termine el año te vamos a ir contando lo que el Playback de Buzzsprout nos dejó
 
 ¡Gracias por no dejar morir el proyecto! 🥺🥺
