@@ -1,0 +1,30 @@
+{
+  "bluesky": {
+    "state": "publishing",
+    "at": "2026-12-30T23:00:39.247Z"
+  },
+  "mastodon": {
+    "state": "publishing",
+    "at": "2026-12-30T23:00:39.247Z"
+  },
+  "facebook": {
+    "state": "publishing",
+    "at": "2026-12-30T23:00:39.247Z"
+  },
+  "threads": {
+    "state": "publishing",
+    "at": "2026-12-30T23:00:39.247Z"
+  },
+  "linkedin": {
+    "state": "publishing",
+    "at": "2026-12-30T23:00:39.247Z"
+  },
+  "x": {
+    "state": "publishing",
+    "at": "2026-12-30T23:00:39.247Z"
+  },
+  "instagram": {
+    "state": "publishing",
+    "at": "2026-12-30T23:00:39.247Z"
+  }
+}
