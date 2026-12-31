@@ -1,11 +1,11 @@
 {
   "bluesky": {
-    "state": "processing",
-    "at": "2026-12-31T15:01:48.545Z",
-    "since": "2026-12-31T15:01:48.545Z",
+    "state": "publishing",
+    "at": "2026-12-31T15:11:14.456Z",
     "processing": {
       "jobId": "dcr6s7joq7qc73cfksqg"
-    }
+    },
+    "since": "2026-12-31T15:01:48.545Z"
   },
   "mastodon": {
     "state": "success",
@@ -33,11 +33,11 @@
     "url": "https://twitter.com/mytypeofradio/status/2138652214012907835"
   },
   "instagram": {
-    "state": "processing",
-    "at": "2026-12-31T15:05:35.140Z",
-    "since": "2026-12-31T15:05:35.140Z",
+    "state": "publishing",
+    "at": "2026-12-31T15:11:14.456Z",
     "processing": {
       "postId": "6b366eb71ce30ac4b786e0ea"
-    }
+    },
+    "since": "2026-12-31T15:05:35.140Z"
   }
 }
