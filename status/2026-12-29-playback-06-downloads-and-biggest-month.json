@@ -1,8 +1,8 @@
 {
   "bluesky": {
-    "state": "publishing",
-    "at": "2026-12-31T17:10:18.257Z",
-    "attempts": 1
+    "state": "success",
+    "at": "2026-12-31T17:10:25.920Z",
+    "url": "https://bsky.app/profile/mytypeof.dev/post/3n5y6grbgud26"
   },
   "mastodon": {
     "state": "success",
@@ -30,11 +30,8 @@
     "url": "https://twitter.com/mytypeofradio/status/2138682163281178746"
   },
   "instagram": {
-    "state": "publishing",
-    "at": "2026-12-31T17:10:18.257Z",
-    "processing": {
-      "postId": "6b368a9b57624d7ef74ad6a4"
-    },
-    "since": "2026-12-31T17:04:34.623Z"
+    "state": "success",
+    "at": "2026-12-31T17:10:26.264Z",
+    "url": "https://www.instagram.com/reel/DhnuGC3Qk08/"
   }
 }
