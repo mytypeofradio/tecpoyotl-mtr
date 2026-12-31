@@ -1,8 +1,7 @@
 {
   "bluesky": {
-    "state": "failed",
-    "at": "2026-12-31T17:00:44.419Z",
-    "error": "Bluesky video: Bluesky video upload failed (503): Server does not have enough capacity to handle uploads, try again in a little bit",
+    "state": "publishing",
+    "at": "2026-12-31T17:10:18.257Z",
     "attempts": 1
   },
   "mastodon": {
@@ -31,11 +30,11 @@
     "url": "https://twitter.com/mytypeofradio/status/2138682163281178746"
   },
   "instagram": {
-    "state": "processing",
-    "at": "2026-12-31T17:04:34.623Z",
-    "since": "2026-12-31T17:04:34.623Z",
+    "state": "publishing",
+    "at": "2026-12-31T17:10:18.257Z",
     "processing": {
       "postId": "6b368a9b57624d7ef74ad6a4"
-    }
+    },
+    "since": "2026-12-31T17:04:34.623Z"
   }
 }
